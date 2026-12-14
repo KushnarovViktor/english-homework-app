@@ -1,0 +1,11 @@
+{
+  "present_continuous": "📘 Present Continuous (now / these days)\nWhen: an action happens now or in this period of time.\nForm: I am / he, she, it is / we, you, they are + verb-ing\n✅ I am learning AI agents these days.\n✅ She is testing the new release now.\n❌ I learning ... (no am!)",
+  "plural_no_s": "📘 Present Simple: plural subject = no -s\nWhen: facts and routines.\nForm: I / you / we / they / agents / developers + verb (no -s)\n✅ AI agents work with tools.\n✅ Developers fix bugs.\n❌ agents works\nOnly he / she / it (one person or thing) gets -s.",
+  "third_person_s": "📘 Present Simple: he / she / it + -s\nWhen: routines and facts about one person or thing.\nForm: he / she / it / the app / my team lead + verb-s\n✅ My team lead checks the board every morning.\n✅ The build runs every night.\n❌ He check ...",
+  "continue_ing": "📘 continue + verb-ing\nAfter continue (also: start, stop, finish, like, keep) use verb-ing.\nForm: continue + working / testing / writing\n✅ After lunch, she continues working.\n✅ I keep testing until the bug is fixed.\n❌ she continues works (two main verbs together is wrong)",
+  "pronoun_them": "📘 Pronouns for things: it / them\nOne thing = it, many things = them.\nhim = a man only.\n✅ I get many tickets and I prioritize them.\n✅ I found a bug and reported it.\n❌ I prioritize him (tickets are not a man)",
+  "possessive_her": "📘 Possessive: his / her / their\nhis = of a man, her = of a woman, their = of many people.\n✅ Anna drives her children to school.\n✅ Tom checks his email.\n❌ She drives his children (if they are her children)",
+  "present_simple_routine": "📘 Present Simple for routines\nWords like every day, usually, always, on Mondays = Present Simple, not Past.\nForm: we discuss / she checks / they don't test\n✅ Every day we discuss the board at the standup.\n❌ Every day we discussed ... (Past = one time, yesterday)",
+  "instead_of": "📘 instead of\nAlways instead OF + person / thing / verb-ing.\n✅ The developer fixed it instead of me.\n✅ I use tea instead of coffee.\n✅ I wrote tests instead of checking manually.\n❌ instead me",
+  "doesnt": "📘 Negative in Present Simple: don't / doesn't\nI / you / we / they + don't + verb\nhe / she / it + doesn't + verb (no -s after doesn't!)\n✅ She doesn't like long meetings.\n✅ The build doesn't run on Sundays.\n❌ She doesn't likes ..."
+}
